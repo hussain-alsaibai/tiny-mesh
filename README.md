@@ -37,7 +37,7 @@ pip install httpx  # only external dependency
 Or via PyPI:
 ```bash
 # From GitHub (recommended -- not yet on PyPI)
-pip install https://github.com/hussain-alsaibai/tiny-mesh.git
+pip install git+https://github.com/hussain-alsaibai/tiny-mesh.git
 ```
 
 ## Quick Start
